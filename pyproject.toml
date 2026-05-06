@@ -1,0 +1,43 @@
+[tool.poetry]
+name = "wifidensepose"
+version = "1.0.0"
+description = "WiFi-based dense human pose estimation using CSI and deep learning"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+license = "MIT"
+
+packages = [
+    { include = "ml" },
+    { include = "app" },
+    { include = "tools" },
+]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+torch = "^2.0.0"
+scipy = "^1.9.0"
+numpy = "^1.21.0"
+pandas = "^1.4.0"
+scikit-learn = "^1.0.0"
+joblib = "^1.1.0"
+pyserial = "^3.5"
+fastapi = "^0.100.0"
+uvicorn = { version = "^0.22.0", extras = ["standard"] }
+pydantic = "^2.0.0"
+pydantic-settings = "^2.0.0"
+websockets = "^11.0"
+pyyaml = "^6.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+pytest-asyncio = "^0.21.0"
+pytest-cov = "^4.1.0"
+black = "^23.0.0"
+flake8 = "^6.0.0"
+mypy = "^1.0.0"
+jupyter = "^1.0.0"
+ipython = "^8.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
